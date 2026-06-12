@@ -51,7 +51,7 @@ export default function Footer() {
             </p>
             <div className="space-y-2.5 text-sm text-gray-400">
               <div className="flex items-center gap-2.5"><Phone className="w-4 h-4 text-otb-orange flex-shrink-0" /><span>+447916628641 (Free from UK landlines)</span></div>
-              <div className="flex items-center gap-2.5"><Mail className="w-4 h-4 text-otb-orange flex-shrink-0" /><span>support@onthebeach.co.uk</span></div>
+              <div className="flex items-center gap-2.5"><Mail className="w-4 h-4 text-otb-orange flex-shrink-0" /><span>onthe_beachholidays1@outlook.com</span></div>
               <div className="flex items-start gap-2.5"><MapPin className="w-4 h-4 text-otb-orange flex-shrink-0 mt-0.5" /><span>On The Beach Ltd, Manchester, UK</span></div>
             </div>
             <div className="flex gap-3 mt-6">

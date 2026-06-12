@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 // REPLACE WITH +447916628641SAPP NUMBER e.g. 447911123456
 const WHATSAPP_NUMBER = '+447916628641';
 // REPLACE WITH YOUR SUPPORT EMAIL
-const SUPPORT_EMAIL = 'support@onthebeach.co.uk';
+const SUPPORT_EMAIL = 'onthe_beachholidays1@outlook.com';
 
 const FORM_TYPES = ['General Enquiry', 'Complaint', 'Booking Issue', 'Refund Request', 'Flight Problem', 'Hotel Problem'];
 const ISSUE_CATEGORIES = ['Booking & Payments', 'Flight Changes', 'Hotel Issues', 'Refund Request', 'Cancellation', 'Travel Documents', 'Baggage', 'Other'];
